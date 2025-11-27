@@ -1,0 +1,32 @@
+{
+  "list": {
+    "title": "Resources",
+    "description": "Manage your resources",
+    "emptyTitle": "No resources",
+    "emptyDescription": "No resources found"
+  },
+  "fields": {
+    "name": "Name",
+    "description": "Description",
+    "status": "Status",
+    "category": "Category",
+    "price": "Price",
+    "quantity": "Quantity",
+    "tags": "Tags"
+  },
+  "details": {
+    "tabs": {
+      "overview": "Overview",
+      "activity": "Activity"
+    },
+    "sections": {
+      "basicInfo": "Basic Information",
+      "basicInfoDescription": "Core resource details",
+      "tags": "Tags",
+      "description": "Description",
+      "recentActivity": "Recent Activity",
+      "recentActivityDescription": "Activity log would go here. This could include changes, updates, or other events related to this resource.",
+      "resourceDetails": "Resource Details"
+    }
+  }
+}

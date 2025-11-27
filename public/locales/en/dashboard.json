@@ -1,0 +1,39 @@
+{
+  "title": "Dashboard",
+  "welcome": "Welcome back, {{name}}!",
+  "overview": "Overview",
+  "stats": {
+    "totalUsers": "Total Users",
+    "activeUsers": "Active Users",
+    "totalRevenue": "Total Revenue",
+    "growth": "Growth",
+    "orders": "Orders",
+    "pendingTasks": "Pending Tasks"
+  },
+  "charts": {
+    "revenue": "Revenue Overview",
+    "users": "User Growth",
+    "orders": "Order Statistics",
+    "revenueDescription": "Monthly revenue overview for the current year",
+    "placeholder": "Chart component goes here"
+  },
+  "recentActivity": {
+    "title": "Recent Activity",
+    "noActivity": "No recent activity",
+    "description": "Latest updates and activities",
+    "viewAll": "View All"
+  },
+  "quickActions": {
+    "title": "Quick Actions",
+    "createResource": "Create Resource",
+    "createResourceDescription": "Add a new resource to the system",
+    "viewReports": "View Reports",
+    "viewReportsDescription": "View detailed analytics and reports",
+    "manageUsers": "Manage Users",
+    "manageUsersDescription": "Add, edit, or remove users"
+  },
+  "experimental": {
+    "title": "🚀 New Dashboard Features",
+    "description": "You're seeing experimental new dashboard features. Provide feedback!"
+  }
+}

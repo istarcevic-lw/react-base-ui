@@ -1,0 +1,32 @@
+{
+  "list": {
+    "title": "Resursi",
+    "description": "Upravljajte svojim resursima",
+    "emptyTitle": "Nema resursa",
+    "emptyDescription": "Nema pronađenih resursa"
+  },
+  "fields": {
+    "name": "Naziv",
+    "description": "Opis",
+    "status": "Status",
+    "category": "Kategorija",
+    "price": "Cijena",
+    "quantity": "Količina",
+    "tags": "Oznake"
+  },
+  "details": {
+    "tabs": {
+      "overview": "Pregled",
+      "activity": "Aktivnost"
+    },
+    "sections": {
+      "basicInfo": "Osnovne informacije",
+      "basicInfoDescription": "Osnovni podaci o resursu",
+      "tags": "Oznake",
+      "description": "Opis",
+      "recentActivity": "Nedavna aktivnost",
+      "recentActivityDescription": "Ovdje bi se prikazivao dnevnik aktivnosti za ovaj resurs.",
+      "resourceDetails": "Detalji resursa"
+    }
+  }
+}

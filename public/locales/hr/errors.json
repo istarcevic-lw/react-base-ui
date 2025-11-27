@@ -1,0 +1,35 @@
+{
+  "general": {
+    "unexpected": "Došlo je do neočekivane greške. Molimo pokušajte ponovo.",
+    "network": "Mrežna greška. Molimo provjerite svoju vezu.",
+    "timeout": "Zahtjev je istekao. Molimo pokušajte ponovo.",
+    "serverError": "Greška servera. Molimo pokušajte kasnije."
+  },
+  "http": {
+    "400": "Neispravan zahtjev. Molimo provjerite svoj unos.",
+    "401": "Neovlašteno. Molimo prijavite se.",
+    "403": "Zabranjeno. Nemate dopuštenje za pristup ovom resursu.",
+    "404": "Nije pronađeno. Traženi resurs ne postoji.",
+    "409": "Sukob. Resurs već postoji.",
+    "422": "Greška validacije. Molimo provjerite svoj unos.",
+    "429": "Previše zahtjeva. Molimo pričekajte i pokušajte ponovo.",
+    "500": "Interna greška servera. Molimo pokušajte kasnije.",
+    "502": "Loš gateway. Molimo pokušajte kasnije.",
+    "503": "Usluga nedostupna. Molimo pokušajte kasnije."
+  },
+  "notFound": {
+    "title": "Stranica nije pronađena",
+    "message": "Stranica koju tražite ne postoji ili je premještena.",
+    "backHome": "Natrag na početnu"
+  },
+  "unauthorized": {
+    "title": "Neovlašteno",
+    "message": "Morate se prijaviti za pristup ovoj stranici.",
+    "signIn": "Prijavi se"
+  },
+  "forbidden": {
+    "title": "Pristup odbijen",
+    "message": "Nemate dopuštenje za pristup ovoj stranici.",
+    "backHome": "Natrag na početnu"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "appName": "React Base UI",
+  "navigation": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "resources": "Resources",
+    "settings": "Settings",
+    "profile": "Profile",
+    "backToResources": "Back to Resources"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "update": "Update",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "search": "Search",
+    "filter": "Filter",
+    "reset": "Reset",
+    "refresh": "Refresh",
+    "export": "Export",
+    "import": "Import",
+    "download": "Download",
+    "upload": "Upload",
+    "logout": "Logout"
+  },
+  "status": {
+    "loading": "Loading...",
+    "saving": "Saving...",
+    "deleting": "Deleting...",
+    "success": "Success",
+    "error": "Error",
+    "warning": "Warning",
+    "info": "Info"
+  },
+  "messages": {
+    "noData": "No data available",
+    "noResults": "No results found",
+    "confirmDelete": "Are you sure you want to delete this item?",
+    "unsavedChanges": "You have unsaved changes. Are you sure you want to leave?"
+  },
+  "pagination": {
+    "showing": "Showing {{from}} to {{to}} of {{total}} results",
+    "page": "Page {{page}} of {{pages}}",
+    "rowsPerPage": "Rows per page",
+    "firstPage": "First page",
+    "lastPage": "Last page",
+    "nextPage": "Next page",
+    "previousPage": "Previous page"
+  },
+  "table": {
+    "actions": "Actions",
+    "selectAll": "Select all",
+    "selected": "{{count}} selected",
+    "sortAsc": "Sort ascending",
+    "sortDesc": "Sort descending",
+    "noSort": "No sort"
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "en": "English",
+    "hr": "Croatian"
+  }
+}

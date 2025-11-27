@@ -1,0 +1,25 @@
+{
+  "required": "Ovo polje je obavezno",
+  "email": "Molimo unesite ispravnu email adresu",
+  "minLength": "Mora sadržavati najmanje {{min}} znakova",
+  "maxLength": "Mora sadržavati najviše {{max}} znakova",
+  "min": "Mora biti najmanje {{min}}",
+  "max": "Mora biti najviše {{max}}",
+  "pattern": "Neispravan format",
+  "passwordMatch": "Lozinke se ne podudaraju",
+  "passwordStrength": {
+    "weak": "Lozinka je preslaba",
+    "requirements": "Lozinka mora sadržavati najmanje 8 znakova, jedno veliko slovo, jedno malo slovo, jedan broj i jedan poseban znak"
+  },
+  "phone": "Molimo unesite ispravan broj telefona",
+  "url": "Molimo unesite ispravan URL",
+  "date": "Molimo unesite ispravan datum",
+  "number": "Molimo unesite ispravan broj",
+  "integer": "Molimo unesite cijeli broj",
+  "positive": "Mora biti pozitivan broj",
+  "negative": "Mora biti negativan broj",
+  "alphanumeric": "Dopuštena su samo slova i brojevi",
+  "unique": "Ova vrijednost je već zauzeta",
+  "fileSize": "Veličina datoteke mora biti manja od {{max}}",
+  "fileType": "Neispravan tip datoteke. Dopušteni tipovi: {{types}}"
+}

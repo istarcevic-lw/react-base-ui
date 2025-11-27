@@ -1,0 +1,74 @@
+{
+  "appName": "React Base UI",
+  "navigation": {
+    "home": "Početna",
+    "dashboard": "Nadzorna ploča",
+    "resources": "Resursi",
+    "settings": "Postavke",
+    "profile": "Profil",
+    "backToResources": "Natrag na resurse"
+  },
+  "actions": {
+    "save": "Spremi",
+    "cancel": "Odustani",
+    "delete": "Obriši",
+    "edit": "Uredi",
+    "create": "Stvori",
+    "update": "Ažuriraj",
+    "submit": "Pošalji",
+    "confirm": "Potvrdi",
+    "close": "Zatvori",
+    "back": "Natrag",
+    "next": "Dalje",
+    "previous": "Prethodno",
+    "search": "Pretraži",
+    "filter": "Filtriraj",
+    "reset": "Resetiraj",
+    "refresh": "Osvježi",
+    "export": "Izvezi",
+    "import": "Uvezi",
+    "download": "Preuzmi",
+    "upload": "Učitaj"
+  },
+  "status": {
+    "loading": "Učitavanje...",
+    "saving": "Spremanje...",
+    "deleting": "Brisanje...",
+    "success": "Uspjeh",
+    "error": "Greška",
+    "warning": "Upozorenje",
+    "info": "Informacija"
+  },
+  "messages": {
+    "noData": "Nema dostupnih podataka",
+    "noResults": "Nema rezultata",
+    "confirmDelete": "Jeste li sigurni da želite obrisati ovu stavku?",
+    "unsavedChanges": "Imate nespremljene promjene. Jeste li sigurni da želite napustiti?"
+  },
+  "pagination": {
+    "showing": "Prikazano {{from}} do {{to}} od {{total}} rezultata",
+    "page": "Stranica {{page}} od {{pages}}",
+    "rowsPerPage": "Redaka po stranici",
+    "firstPage": "Prva stranica",
+    "lastPage": "Zadnja stranica",
+    "nextPage": "Sljedeća stranica",
+    "previousPage": "Prethodna stranica"
+  },
+  "table": {
+    "actions": "Akcije",
+    "selectAll": "Odaberi sve",
+    "selected": "{{count}} odabrano",
+    "sortAsc": "Sortiraj uzlazno",
+    "sortDesc": "Sortiraj silazno",
+    "noSort": "Bez sortiranja"
+  },
+  "theme": {
+    "light": "Svijetla",
+    "dark": "Tamna",
+    "system": "Sustav"
+  },
+  "language": {
+    "en": "Engleski",
+    "hr": "Hrvatski"
+  }
+}

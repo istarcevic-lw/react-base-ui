@@ -1,0 +1,39 @@
+{
+  "title": "Nadzorna ploča",
+  "welcome": "Dobrodošli natrag, {{name}}!",
+  "overview": "Pregled",
+  "stats": {
+    "totalUsers": "Ukupno korisnika",
+    "activeUsers": "Aktivni korisnici",
+    "totalRevenue": "Ukupni prihod",
+    "growth": "Rast",
+    "orders": "Narudžbe",
+    "pendingTasks": "Zadaci na čekanju"
+  },
+  "charts": {
+    "revenue": "Pregled prihoda",
+    "users": "Rast korisnika",
+    "orders": "Statistika narudžbi",
+    "revenueDescription": "Mjesečni pregled prihoda za tekuću godinu",
+    "placeholder": "Ovdje dolazi komponenta grafikona"
+  },
+  "recentActivity": {
+    "title": "Nedavna aktivnost",
+    "noActivity": "Nema nedavne aktivnosti",
+    "description": "Najnovija ažuriranja i aktivnosti",
+    "viewAll": "Prikaži sve"
+  },
+  "quickActions": {
+    "title": "Brze akcije",
+    "createResource": "Stvori resurs",
+    "createResourceDescription": "Dodaj novi resurs u sustav",
+    "viewReports": "Pregledaj izvješća",
+    "viewReportsDescription": "Pregledaj detaljnu analitiku i izvješća",
+    "manageUsers": "Upravljaj korisnicima",
+    "manageUsersDescription": "Dodaj, uredi ili ukloni korisnike"
+  },
+  "experimental": {
+    "title": "🚀 Nove značajke nadzorne ploče",
+    "description": "Vidite eksperimentalne nove značajke nadzorne ploče. Pošaljite povratne informacije!"
+  }
+}
